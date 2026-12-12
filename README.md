@@ -6,9 +6,9 @@ A reproducible Python integration of **COLMAP Structure from Motion** and **Brus
 
 Watch the original ETH3D Pipes input images followed by interactive exploration of the reconstructed 3D Gaussian Splatting model in Brush. The recording includes close-up views and visible reconstruction artifacts; it demonstrates offline reconstruction viewing, not robot localization or real-time SLAM.
 
-[![Watch the ETH3D Pipes project demonstration](assets/pipes_demo_thumbnail.jpg)](assets/pipes_demo.mp4)
+[![Watch the ETH3D Pipes project demonstration](assets/pipes_demo_thumbnail.jpg)](https://raw.githubusercontent.com/Mojgan-arch/vision-based-3d-perception-mapping/main/assets/pipes_demo.mp4)
 
-[Watch or download the demonstration](assets/pipes_demo.mp4) · 35 seconds · H.264 MP4 · 3.55 MB · silent
+[Watch or download the demonstration](https://raw.githubusercontent.com/Mojgan-arch/vision-based-3d-perception-mapping/main/assets/pipes_demo.mp4) · 35 seconds · H.264 MP4 · 3.55 MB · silent
 
 ETH3D-derived footage: [dataset credit and CC BY-NC-SA 4.0 terms](assets/ATTRIBUTION.md). See [recording details and publication review](docs/DEMO.md).
 
@@ -19,7 +19,9 @@ player in Preview. Keep the clickable thumbnail as a fallback. No URL exists yet
 
 **Local publication candidate:** source ownership and publication licensing require confirmation. No project-wide open-source license has been assigned. See [publication eligibility](docs/PUBLICATION_ELIGIBILITY.md).
 
-![Pipeline architecture](assets/architecture.svg)
+<p align="center">
+  <img src="assets/architecture.svg" width="600" alt="COLMAP and Brush workflow: supplied intrinsics, coupled camera poses and sparse geometry, Gaussian initialization, reconstruction and evaluation">
+</p>
 
 ## Motivation and technical objectives
 
@@ -29,45 +31,9 @@ The Python contribution is orchestration, calibration conversion, dataset prepar
 
 ## Architecture and processing workflow
 
-```mermaid
----
-title: Vision-Based 3D Perception & Mapping
----
-%%{init: {"theme":"base","fontFamily":"Arial","htmlLabels":true,"markdownAutoWrap":false,"themeVariables":{"fontFamily":"Arial, sans-serif","fontSize":"22px","primaryColor":"#D7E3ED","primaryTextColor":"#1F2937","primaryBorderColor":"#94A3B8","lineColor":"#64748B","background":"#E5E7EB","clusterBkg":"#E5E7EB","clusterBorder":"#E5E7EB","titleColor":"#1F2937"},"flowchart":{"htmlLabels":true,"nodeSpacing":28,"rankSpacing":30,"padding":18,"wrappingWidth":800,"curve":"linear"}}}%%
-flowchart TB
-  subgraph WORKFLOW[" "]
-    direction TB
-    subgraph INPUTS[" "]
-      direction LR
-      A["Multi-view RGB<br/>images"] --> B["Data<br/>preparation"]
-    end
-    C["Supplied calibration<br/>Scaled intrinsics"]
-    subgraph COLMAP["COLMAP"]
-      direction TB
-      subgraph FEATURES[" "]
-        direction LR
-        D["SIFT feature<br/>extraction"] --> E["Feature<br/>matching"]
-      end
-      FEATURES --> F["Structure from<br/>Motion"]
-    end
-    INPUTS --> C --> COLMAP
-    COLMAP --> G["Estimated camera poses<br/>Pose estimation"]
-    COLMAP --> H["Sparse point cloud<br/>Triangulation"]
-    H --> I["Gaussian<br/>initialization"]
-    G ---> J["Brush Gaussian<br/>Splatting"]
-    I --> J
-    J --> K["3D visualization<br/>and evaluation"]
-  end
-  classDef sfm fill:#D7E3ED,stroke:#94A3B8,stroke-width:2px,color:#1F2937,font-size:22px,font-weight:600,font-family:Arial;
-  classDef gaussian fill:#CCE2E0,stroke:#94A3B8,stroke-width:2px,color:#1F2937,font-size:22px,font-weight:600;
-  class A,B,C,D,E,F,G,H sfm;
-  class I,J,K gaussian;
-  style WORKFLOW fill:#E5E7EB,stroke:#E5E7EB,color:#1F2937,font-size:24px,font-weight:600
-  style FEATURES fill:#E5E7EB,stroke:#E5E7EB
-  style INPUTS fill:#E5E7EB,stroke:#E5E7EB
-  style COLMAP fill:#E5E7EB,stroke:#94A3B8,stroke-width:2px,color:#1F2937,font-size:22px,font-weight:600
-  linkStyle default stroke:#64748B,stroke-width:3px;
-```
+<p align="center">
+  <img src="assets/architecture.svg" width="600" alt="COLMAP and Brush workflow: supplied intrinsics, coupled camera poses and sparse geometry, Gaussian initialization, reconstruction and evaluation">
+</p>
 
 Pose estimation and triangulation are coupled inside COLMAP SfM; the diagram separates their outputs for clarity. Calibration is supplied and scaled, not newly measured. Reference poses are used for evaluation only.
 
@@ -141,7 +107,7 @@ After your own run, open `outputs/ETH3D_Pipes/<run>/visualize/index.html`. To in
 .\launch_viewer.cmd outputs/ETH3D_Pipes/phase2_progressive/train/gaussians.ply
 ```
 
-The recorded [project demonstration](assets/pipes_demo.mp4) shows input imagery and interactive Brush model inspection. Its source, encoding, privacy-review scope and future GitHub player instructions are documented in [docs/DEMO.md](docs/DEMO.md).
+The recorded [project demonstration](https://raw.githubusercontent.com/Mojgan-arch/vision-based-3d-perception-mapping/main/assets/pipes_demo.mp4) shows input imagery and interactive Brush model inspection. Its source, encoding, privacy-review scope and future GitHub player instructions are documented in [docs/DEMO.md](docs/DEMO.md).
 
 ## Current limitations and future development
 

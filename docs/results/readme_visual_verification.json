@@ -1,0 +1,40 @@
+{
+  "baseline_commit": "6806a5699c8df86589504be410314a8b071d0837",
+  "diagram_dimensions": [
+    600,
+    710
+  ],
+  "label_px": 18,
+  "stage_count": 11,
+  "github_before": {
+    "svg": [
+      800,
+      1038
+    ],
+    "mermaid_iframe": [
+      838,
+      1337
+    ]
+  },
+  "mermaid_source_preserved": "docs/ARCHITECTURE.md",
+  "video_url": "https://raw.githubusercontent.com/Mojgan-arch/vision-based-3d-perception-mapping/main/assets/pipes_demo.mp4",
+  "video_http_status": 200,
+  "video_content_type": "application/octet-stream",
+  "video_sha256": "8ccea7a4cfbd2390e5a367aaeee7e9044d7109bb03087ca7772f116be0d18945",
+  "video_bytes": 3548767,
+  "scope": "Compact README diagrams and direct raw video links; original Mermaid source retained.",
+  "local_browser_check": {
+    "width": 600,
+    "height": 710,
+    "nodes": 11,
+    "clipped": []
+  },
+  "static_checks": {
+    "public_files_checked": 69,
+    "failures": []
+  },
+  "protected_tracked_files_unchanged": 64,
+  "original_mermaid_source_exact": true,
+  "visual_review": "Readable at 600 pixels in an 838-pixel README content area; no clipping or arrow/text overlaps.",
+  "video_delivery_note": "GitHub raw serves application/octet-stream; download is supported, inline browser playback varies."
+}
