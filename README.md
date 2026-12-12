@@ -11,8 +11,6 @@ Watch the original ETH3D Pipes input images followed by interactive exploration 
 https://github.com/user-attachments/assets/c836ff73-d162-461b-873d-36103cd3114f
 
 
-[![Watch the ETH3D Pipes project demonstration](assets/pipes_demo_thumbnail.jpg)](https://raw.githubusercontent.com/Mojgan-arch/vision-based-3d-perception-mapping/main/assets/pipes_demo.mp4)
-
 [Watch or download the demonstration](https://raw.githubusercontent.com/Mojgan-arch/vision-based-3d-perception-mapping/main/assets/pipes_demo.mp4) · 35 seconds · H.264 MP4 · 3.55 MB · silent
 
 ETH3D-derived footage: [dataset credit and CC BY-NC-SA 4.0 terms](assets/ATTRIBUTION.md). See [recording details and publication review](docs/DEMO.md).
