@@ -23,7 +23,7 @@ player in Preview. Keep the clickable thumbnail as a fallback. No URL exists yet
 **Local publication candidate:** source ownership and publication licensing require confirmation. No project-wide open-source license has been assigned. See [publication eligibility](docs/PUBLICATION_ELIGIBILITY.md).
 
 <p align="center">
-  <img src="assets/architecture.svg" width="600" alt="COLMAP and Brush workflow: supplied intrinsics, coupled camera poses and sparse geometry, Gaussian initialization, reconstruction and evaluation">
+  <img src="assets/architecture.svg" width="450" alt="COLMAP and Brush workflow: supplied intrinsics, coupled camera poses and sparse geometry, Gaussian initialization, reconstruction and evaluation">
 </p>
 
 ## Motivation and technical objectives
@@ -35,7 +35,7 @@ The Python contribution is orchestration, calibration conversion, dataset prepar
 ## Architecture and processing workflow
 
 <p align="center">
-  <img src="assets/architecture.svg" width="600" alt="COLMAP and Brush workflow: supplied intrinsics, coupled camera poses and sparse geometry, Gaussian initialization, reconstruction and evaluation">
+  <img src="assets/architecture.svg" width="450" alt="COLMAP and Brush workflow: supplied intrinsics, coupled camera poses and sparse geometry, Gaussian initialization, reconstruction and evaluation">
 </p>
 
 Pose estimation and triangulation are coupled inside COLMAP SfM; the diagram separates their outputs for clarity. Calibration is supplied and scaled, not newly measured. Reference poses are used for evaluation only.
