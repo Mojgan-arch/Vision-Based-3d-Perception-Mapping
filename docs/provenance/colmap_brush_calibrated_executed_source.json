@@ -1,0 +1,62 @@
+[
+  {
+    "path": "__init__.py",
+    "bytes": 46,
+    "sha256": "a2c5b81b8924090c871944eae5c1ab5f12a3e2680fc9f195a10f6b8a8790da2b"
+  },
+  {
+    "path": "archives.py",
+    "bytes": 2704,
+    "sha256": "c7715673fc94b55daecd561ab526d71df10fb7cc072ab51e6393b2d20a1835a6"
+  },
+  {
+    "path": "brush.py",
+    "bytes": 6573,
+    "sha256": "d5cbd75a8ab94caf8ac6193f7b50fa3e6e281148757c3c6f8c7ec68998d62111"
+  },
+  {
+    "path": "common.py",
+    "bytes": 4569,
+    "sha256": "a2c0eb3502edd37963ff53b1f3b831ddf1649be0239b138e3dd88122e7fffe97"
+  },
+  {
+    "path": "evaluate.py",
+    "bytes": 4017,
+    "sha256": "e07ea253bc68628273b03a676cda4533225c33da49294692f21892d4ff8fdf36"
+  },
+  {
+    "path": "gaussian.py",
+    "bytes": 8505,
+    "sha256": "e2c61cf1631cf76f4a3c84f96bec91242df85f487d237b48ec20a4fee86af178"
+  },
+  {
+    "path": "model.py",
+    "bytes": 6439,
+    "sha256": "89f25bf1e5b0ef5e093993427e62ca32b252abb93e42a57dec50cb3c070999da"
+  },
+  {
+    "path": "pipeline.py",
+    "bytes": 5733,
+    "sha256": "fafff67b61c76315209f1c3a138a67416d7c261c45bcfa9dadb00a66234a5ef9"
+  },
+  {
+    "path": "prepare.py",
+    "bytes": 3196,
+    "sha256": "4c944476a27dcbb741a9c03470b21eee4f5f72abbf4a7e591ffa2c044d10e7db"
+  },
+  {
+    "path": "sfm.py",
+    "bytes": 6662,
+    "sha256": "a54f0cd7ba8b06cb3a639c54b821c3c19a0dd7a0106d4118ae1fde68caa68b30"
+  },
+  {
+    "path": "training.py",
+    "bytes": 369,
+    "sha256": "c5d5614a357ed48d0a9359e5d53f329f192b492efc448b368f51efd55eaadbdb"
+  },
+  {
+    "path": "visualize.py",
+    "bytes": 2771,
+    "sha256": "d130eb6655fd3df4fae8ecf72558bebeb8ccd0502c2606c3c43a07341dd44d87"
+  }
+]

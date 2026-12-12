@@ -1,0 +1,46 @@
+[
+  {
+    "run": "colmap_brush_calibrated",
+    "stage_artifact_integrity": {
+      "inspect": true,
+      "prepare": true,
+      "sfm": true,
+      "train": true,
+      "visualize": true,
+      "evaluate": true
+    },
+    "historical_source_vs_present_original_mismatches": [
+      "brush.py",
+      "common.py",
+      "prepare.py",
+      "sfm.py"
+    ],
+    "metrics_recomputed": true
+  },
+  {
+    "run": "phase2_progressive",
+    "stage_artifact_integrity": {
+      "inspect": true,
+      "prepare": true,
+      "sfm": true,
+      "train": true,
+      "visualize": true,
+      "evaluate": true
+    },
+    "historical_source_vs_present_original_mismatches": [],
+    "metrics_recomputed": true
+  },
+  {
+    "run": "phase2_improved",
+    "stage_artifact_integrity": {
+      "inspect": true,
+      "prepare": true,
+      "sfm": true,
+      "train": true,
+      "visualize": true,
+      "evaluate": true
+    },
+    "historical_source_vs_present_original_mismatches": [],
+    "metrics_recomputed": true
+  }
+]

@@ -1,0 +1,4 @@
+# CPU orchestration/evaluation only. Brush is a separate portable GPU executable.
+numpy==2.2.6
+Pillow==11.3.0
+scikit-image==0.25.2

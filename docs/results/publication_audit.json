@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-12",
+  "source_file_metadata_count": 8301,
+  "source_metadata_unchanged": true,
+  "selected_source_hashes_unchanged": 46,
+  "original_input_archives_hash_verified": 3,
+  "source_module_algorithms_unchanged_ast_excluding_docstrings": [
+    "archives.py",
+    "brush.py",
+    "common.py",
+    "evaluate.py",
+    "fixed_evaluation.py",
+    "gaussian.py",
+    "model.py",
+    "pipeline.py",
+    "pose_metrics.py",
+    "prepare.py",
+    "sfm.py",
+    "training.py",
+    "visualize.py",
+    "__init__.py"
+  ],
+  "sensitive_scan_findings": [],
+  "sensitive_scan_scope": "All public text files; private .publication excluded intentionally. Recognized credential patterns, personal machine paths, internal project terms and email patterns. Required public scholarly attribution retained. JPEG metadata omitted; representative gallery visually reviewed. Not a guarantee against unknown secret formats.",
+  "git_directory_absent": true,
+  "no_sfm_or_training_executed": true,
+  "no_installations": true,
+  "no_publication": true,
+  "other_projects_not_accessed": true,
+  "static_repository_check": {
+    "public_files_checked": 64,
+    "failures": []
+  },
+  "video_update": {
+    "date": "2026-12-12",
+    "verification": "docs/results/video_verification.json",
+    "scope": "Destination workspace only; historical source-preservation checks above were not rerun.",
+    "original_preserved": true,
+    "private_original_excluded": true,
+    "local_zip_backups_excluded": true,
+    "static_repository_check": {
+      "public_files_checked": 67,
+      "failures": []
+    }
+  },
+  "diagram_update": {
+    "date": "2026-12-12",
+    "verification": "docs/results/diagram_verification.json",
+    "readme_scope_verified": true,
+    "visual_widths_css_px": [
+      800,
+      720
+    ],
+    "static_repository_check": {
+      "public_files_checked": 68,
+      "failures": []
+    },
+    "historical_checks_not_rerun": true
+  }
+}

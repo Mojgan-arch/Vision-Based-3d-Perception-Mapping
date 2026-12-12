@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1038" viewBox="0 0 800 1038" role="img" aria-labelledby="title desc">
+<title id="title">Vision-Based 3D Perception &amp; Mapping</title>
+<desc id="desc">Prepared multi-view images and supplied intrinsics feed COLMAP SIFT, matching and Structure from Motion. Estimated camera poses and triangulated sparse points are coupled SfM outputs. Sparse points initialize Gaussians; poses and initialized Gaussians feed Brush, followed by visualization and evaluation.</desc>
+<defs><marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="14" markerHeight="14" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1 L11 6 L1 11 Z" fill="#64748B"/></marker></defs>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#1F2937;text-anchor:middle}.node rect{stroke:#94A3B8;stroke-width:2}.node text{font-size:23px;font-weight:600}.edge{fill:none;stroke:#64748B;stroke-width:3;stroke-linejoin:round;marker-end:url(#arrow)}.caption{font-size:20px;font-weight:600}</style>
+<rect width="800" height="1038" fill="#E5E7EB"/>
+<text x="400" y="49" font-size="28" font-weight="600">Vision-Based 3D Perception &amp; Mapping</text>
+<g class="node"><rect x="24" y="92" width="224" height="96" rx="8" fill="#D7E3ED"/><text x="136" y="133"><tspan x="136" dy="0">Multi-view RGB</tspan><tspan x="136" dy="30">images</tspan></text></g>
+<g class="node"><rect x="288" y="92" width="224" height="96" rx="8" fill="#D7E3ED"/><text x="400" y="133"><tspan x="400" dy="0">Data</tspan><tspan x="400" dy="30">preparation</tspan></text></g>
+<g class="node"><rect x="552" y="92" width="224" height="96" rx="8" fill="#D7E3ED"/><text x="664" y="119"><tspan x="664" dy="0">Supplied</tspan><tspan x="664" dy="28">calibration</tspan><tspan x="664" dy="28">Scaled intrinsics</tspan></text></g>
+<path class="edge" d="M248 140 H282"/><path class="edge" d="M512 140 H546"/>
+<rect x="24" y="232" width="752" height="170" rx="8" fill="#E5E7EB" stroke="#94A3B8" stroke-width="2"/>
+<text x="400" y="264" class="caption">COLMAP · Structure from Motion</text>
+<g class="node"><rect x="40" y="284" width="208" height="92" rx="8" fill="#D7E3ED"/><text x="144" y="323"><tspan x="144" dy="0">SIFT feature</tspan><tspan x="144" dy="30">extraction</tspan></text></g>
+<g class="node"><rect x="296" y="284" width="208" height="92" rx="8" fill="#D7E3ED"/><text x="400" y="323"><tspan x="400" dy="0">Feature</tspan><tspan x="400" dy="30">matching</tspan></text></g>
+<g class="node"><rect x="552" y="284" width="208" height="92" rx="8" fill="#D7E3ED"/><text x="656" y="323"><tspan x="656" dy="0">Structure from</tspan><tspan x="656" dy="30">Motion</tspan></text></g>
+<path class="edge" d="M664 188 V210 H144 V278"/>
+<path class="edge" d="M248 330 H290"/><path class="edge" d="M504 330 H546"/>
+<path class="edge" d="M656 376 V426 H200 V480"/><path class="edge" d="M656 426 H600 V480"/>
+<text x="400" y="459" class="caption">Coupled COLMAP outputs</text>
+<g class="node"><rect x="60" y="486" width="280" height="100" rx="8" fill="#D7E3ED"/><text x="200" y="515"><tspan x="200" dy="0">Estimated camera</tspan><tspan x="200" dy="28">poses</tspan><tspan x="200" dy="28">Pose estimation</tspan></text></g>
+<g class="node"><rect x="460" y="486" width="280" height="100" rx="8" fill="#D7E3ED"/><text x="600" y="529"><tspan x="600" dy="0">Sparse point cloud</tspan><tspan x="600" dy="30">Triangulation</tspan></text></g>
+<g class="node"><rect x="460" y="642" width="280" height="92" rx="8" fill="#CCE2E0"/><text x="600" y="681"><tspan x="600" dy="0">Gaussian</tspan><tspan x="600" dy="30">initialization</tspan></text></g>
+<path class="edge" d="M600 586 V636"/>
+<g class="node"><rect x="250" y="794" width="300" height="92" rx="8" fill="#CCE2E0"/><text x="400" y="833"><tspan x="400" dy="0">Brush Gaussian</tspan><tspan x="400" dy="30">Splatting</tspan></text></g>
+<path class="edge" d="M200 586 V840 H244"/>
+<path class="edge" d="M600 734 V766 H400 V788"/>
+<g class="node"><rect x="250" y="930" width="300" height="88" rx="8" fill="#CCE2E0"/><text x="400" y="967"><tspan x="400" dy="0">3D visualization</tspan><tspan x="400" dy="30">and evaluation</tspan></text></g>
+<path class="edge" d="M400 886 V924"/>
+</svg>

@@ -1,0 +1,33 @@
+{
+  "prepare": {
+    "extract_archives": true,
+    "archives": [{"key": "raw", "path": "pipes_dslr_jpg.7z"}],
+    "images": {"root": "raw", "path": "pipes/images"},
+    "model": {"root": "raw", "path": "pipes/dslr_calibration_jpg"},
+    "max_image_side": 3200,
+    "jpeg_quality": 98
+  },
+  "sfm": {
+    "backend": "colmap",
+    "reuse_run": "outputs/ETH3D_Pipes/phase2_progressive"
+  },
+  "train": {
+    "backend": "brush",
+    "executable": "tools/brush-0.3.0/brush_app.exe",
+    "evaluation_reference": "outputs/ETH3D_Pipes/colmap_brush_calibrated",
+    "iterations": 15000,
+    "checkpoint_every": 3000,
+    "max_initial_points": 50000,
+    "max_splats": 350000,
+    "max_resolution": 1280,
+    "sh_degree": 3,
+    "holdout_every": 5,
+    "refine_every": 100,
+    "growth_stop_iter": 10000,
+    "growth_select_fraction": 0.2,
+    "growth_grad_threshold": 0.00002,
+    "gpu_memory_guard_mib": 6500,
+    "timeout_seconds": 3600,
+    "seed": 42
+  }
+}

@@ -1,0 +1,799 @@
+{
+  "runs": [
+    {
+      "run": "colmap_brush_calibrated",
+      "registered_images": 11,
+      "input_images": 14,
+      "sparse_points": 924,
+      "reprojection_px": 0.4259359597031022,
+      "reprojection_at1600px": 0.4259359597031022,
+      "psnr_db": 18.828230119218286,
+      "ssim": 0.7146045233137338,
+      "per_view": [
+        {
+          "image": "dslr_images/DSC_0634.JPG",
+          "mse": 0.0093757465415974,
+          "psnr_db": 20.27994141628191,
+          "perfect_match": false,
+          "ssim": 0.7300734888090471
+        },
+        {
+          "image": "dslr_images/DSC_0640.JPG",
+          "mse": 0.014533314369428153,
+          "psnr_db": 18.376353321431463,
+          "perfect_match": false,
+          "ssim": 0.7653854554962077
+        },
+        {
+          "image": "dslr_images/DSC_0645.JPG",
+          "mse": 0.01648771371715706,
+          "psnr_db": 17.828395619941485,
+          "perfect_match": false,
+          "ssim": 0.6483546256359466
+        }
+      ],
+      "gaussians": 1562,
+      "iterations": 1500,
+      "sfm_long_side": 1600,
+      "training_long_side": 640,
+      "eval_sizes": {
+        "dslr_images/DSC_0634.JPG": [
+          640,
+          426
+        ],
+        "dslr_images/DSC_0640.JPG": [
+          640,
+          426
+        ],
+        "dslr_images/DSC_0645.JPG": [
+          640,
+          426
+        ]
+      },
+      "sh_degree": 0,
+      "stage_seconds": {
+        "inspect": 0.37024789999850327,
+        "prepare": 8.971568699998898,
+        "sfm": 11.309878600004595,
+        "train": 15.418489199997566,
+        "visualize": 0.05137810000451282,
+        "evaluate": 0.7844025000013062
+      },
+      "training_seconds": 15.418489199997566,
+      "wall_seconds": 36.90596500000538,
+      "sfm_compute_seconds": 11.309878600004595,
+      "sfm_reused": false,
+      "sampled_gpu_mib": 258.0,
+      "pose_all": {
+        "matched_cameras": 11,
+        "alignment": "Least-squares Sim(3) fitted to all common camera centers",
+        "translation_units": "Reference coordinate units; metre scale not independently verified",
+        "scale": 0.20692718672337693,
+        "rotation": [
+          [
+            0.9986814846642692,
+            -0.0001980394785074886,
+            -0.051334715048748765
+          ],
+          [
+            0.05133147342630233,
+            0.01573383799895041,
+            0.9985577230073927
+          ],
+          [
+            0.0006099382395752876,
+            -0.9998761958973663,
+            0.01572325835048716
+          ]
+        ],
+        "translation": [
+          0.307339935845039,
+          0.013827709795360438,
+          0.18472339877934119
+        ],
+        "center_rmse": 0.00790655315123316,
+        "center_median": 0.0033700350633692647,
+        "center_max": 0.020179950257106814,
+        "reference_camera_extent": 2.9621689025664306,
+        "center_rmse_percent_extent": 0.26691770156600125,
+        "rotation_mean_degrees": 0.39694727127843543,
+        "rotation_max_degrees": 0.5370475094349676,
+        "per_image": [
+          {
+            "name": "dslr_images/DSC_0634.JPG",
+            "center_error": 0.00483623547718145,
+            "rotation_error_degrees": 0.5370475094349676
+          },
+          {
+            "name": "dslr_images/DSC_0635.JPG",
+            "center_error": 0.0033700350633692647,
+            "rotation_error_degrees": 0.4701253784098682
+          },
+          {
+            "name": "dslr_images/DSC_0636.JPG",
+            "center_error": 0.002597038811577544,
+            "rotation_error_degrees": 0.39384229176960844
+          },
+          {
+            "name": "dslr_images/DSC_0638.JPG",
+            "center_error": 0.011638462642252125,
+            "rotation_error_degrees": 0.44305793621027784
+          },
+          {
+            "name": "dslr_images/DSC_0639.JPG",
+            "center_error": 0.020179950257106814,
+            "rotation_error_degrees": 0.16887875047435197
+          },
+          {
+            "name": "dslr_images/DSC_0640.JPG",
+            "center_error": 0.005261885509435897,
+            "rotation_error_degrees": 0.2968066128979431
+          },
+          {
+            "name": "dslr_images/DSC_0641.JPG",
+            "center_error": 0.006621568938640668,
+            "rotation_error_degrees": 0.45932853827922354
+          },
+          {
+            "name": "dslr_images/DSC_0642.JPG",
+            "center_error": 0.0029038028062284525,
+            "rotation_error_degrees": 0.34422354426377955
+          },
+          {
+            "name": "dslr_images/DSC_0643.JPG",
+            "center_error": 0.002426301761541132,
+            "rotation_error_degrees": 0.530244821039095
+          },
+          {
+            "name": "dslr_images/DSC_0644.JPG",
+            "center_error": 0.002621680217547434,
+            "rotation_error_degrees": 0.396189974909501
+          },
+          {
+            "name": "dslr_images/DSC_0645.JPG",
+            "center_error": 0.003278635698200536,
+            "rotation_error_degrees": 0.3266746263741733
+          }
+        ]
+      },
+      "pose_common_baseline": {
+        "matched_cameras": 11,
+        "alignment": "Least-squares Sim(3) fitted to all common camera centers",
+        "translation_units": "Reference coordinate units; metre scale not independently verified",
+        "scale": 0.20692718672337693,
+        "rotation": [
+          [
+            0.9986814846642692,
+            -0.0001980394785074886,
+            -0.051334715048748765
+          ],
+          [
+            0.05133147342630233,
+            0.01573383799895041,
+            0.9985577230073927
+          ],
+          [
+            0.0006099382395752876,
+            -0.9998761958973663,
+            0.01572325835048716
+          ]
+        ],
+        "translation": [
+          0.307339935845039,
+          0.013827709795360438,
+          0.18472339877934119
+        ],
+        "center_rmse": 0.00790655315123316,
+        "center_median": 0.0033700350633692647,
+        "center_max": 0.020179950257106814,
+        "reference_camera_extent": 2.9621689025664306,
+        "center_rmse_percent_extent": 0.26691770156600125,
+        "rotation_mean_degrees": 0.39694727127843543,
+        "rotation_max_degrees": 0.5370475094349676,
+        "per_image": [
+          {
+            "name": "dslr_images/DSC_0634.JPG",
+            "center_error": 0.00483623547718145,
+            "rotation_error_degrees": 0.5370475094349676
+          },
+          {
+            "name": "dslr_images/DSC_0635.JPG",
+            "center_error": 0.0033700350633692647,
+            "rotation_error_degrees": 0.4701253784098682
+          },
+          {
+            "name": "dslr_images/DSC_0636.JPG",
+            "center_error": 0.002597038811577544,
+            "rotation_error_degrees": 0.39384229176960844
+          },
+          {
+            "name": "dslr_images/DSC_0638.JPG",
+            "center_error": 0.011638462642252125,
+            "rotation_error_degrees": 0.44305793621027784
+          },
+          {
+            "name": "dslr_images/DSC_0639.JPG",
+            "center_error": 0.020179950257106814,
+            "rotation_error_degrees": 0.16887875047435197
+          },
+          {
+            "name": "dslr_images/DSC_0640.JPG",
+            "center_error": 0.005261885509435897,
+            "rotation_error_degrees": 0.2968066128979431
+          },
+          {
+            "name": "dslr_images/DSC_0641.JPG",
+            "center_error": 0.006621568938640668,
+            "rotation_error_degrees": 0.45932853827922354
+          },
+          {
+            "name": "dslr_images/DSC_0642.JPG",
+            "center_error": 0.0029038028062284525,
+            "rotation_error_degrees": 0.34422354426377955
+          },
+          {
+            "name": "dslr_images/DSC_0643.JPG",
+            "center_error": 0.002426301761541132,
+            "rotation_error_degrees": 0.530244821039095
+          },
+          {
+            "name": "dslr_images/DSC_0644.JPG",
+            "center_error": 0.002621680217547434,
+            "rotation_error_degrees": 0.396189974909501
+          },
+          {
+            "name": "dslr_images/DSC_0645.JPG",
+            "center_error": 0.003278635698200536,
+            "rotation_error_degrees": 0.3266746263741733
+          }
+        ]
+      },
+      "unregistered": [
+        "dslr_images/DSC_0637.JPG",
+        "dslr_images/DSC_0646.JPG",
+        "dslr_images/DSC_0647.JPG"
+      ]
+    },
+    {
+      "run": "phase2_progressive",
+      "registered_images": 14,
+      "input_images": 14,
+      "sparse_points": 21782,
+      "reprojection_px": 0.4085952670644457,
+      "reprojection_at1600px": 0.20429763353222286,
+      "psnr_db": 18.470929177555266,
+      "ssim": 0.8153909925831558,
+      "per_view": [
+        {
+          "image": "dslr_images/DSC_0634.JPG",
+          "mse": 0.006125360081051046,
+          "psnr_db": 22.128683760871915,
+          "perfect_match": false,
+          "ssim": 0.8919098901779013
+        },
+        {
+          "image": "dslr_images/DSC_0640.JPG",
+          "mse": 0.023546972442433655,
+          "psnr_db": 16.280649244616143,
+          "perfect_match": false,
+          "ssim": 0.7903591614879647
+        },
+        {
+          "image": "dslr_images/DSC_0645.JPG",
+          "mse": 0.019936758459789445,
+          "psnr_db": 17.003454527177748,
+          "perfect_match": false,
+          "ssim": 0.7639039260836012
+        }
+      ],
+      "gaussians": 200000,
+      "iterations": 5000,
+      "sfm_long_side": 3200,
+      "training_long_side": 960,
+      "eval_sizes": {
+        "dslr_images/DSC_0634.JPG": [
+          640,
+          426
+        ],
+        "dslr_images/DSC_0640.JPG": [
+          640,
+          426
+        ],
+        "dslr_images/DSC_0645.JPG": [
+          640,
+          426
+        ]
+      },
+      "sh_degree": 2,
+      "stage_seconds": {
+        "inspect": 0.39986669999780133,
+        "prepare": 12.732536900002742,
+        "sfm": 425.13854739999806,
+        "train": 106.43289630000072,
+        "visualize": 0.368994800002838,
+        "evaluate": 1.447924799998873
+      },
+      "training_seconds": 106.43289630000072,
+      "wall_seconds": 546.520766900001,
+      "sfm_compute_seconds": 425.13854739999806,
+      "sfm_reused": false,
+      "sampled_gpu_mib": 1161.0,
+      "pose_all": {
+        "matched_cameras": 14,
+        "alignment": "Least-squares Sim(3) fitted to all common camera centers",
+        "translation_units": "Reference coordinate units; metre scale not independently verified",
+        "scale": 0.2387317471254201,
+        "rotation": [
+          [
+            0.9984224501506191,
+            -0.0062489009675547845,
+            -0.0557993035075899
+          ],
+          [
+            0.055943326672762826,
+            0.025911633951203626,
+            0.9980976562575247
+          ],
+          [
+            -0.004791162282681024,
+            -0.9996447061144663,
+            0.026220341365140266
+          ]
+        ],
+        "translation": [
+          0.10251434951479521,
+          0.038499692965853385,
+          0.18458329281488375
+        ],
+        "center_rmse": 0.0016580477694000959,
+        "center_median": 0.001269998022706392,
+        "center_max": 0.0035824258635993684,
+        "reference_camera_extent": 3.1254041878219065,
+        "center_rmse_percent_extent": 0.05305066704206309,
+        "rotation_mean_degrees": 0.04441610999293951,
+        "rotation_max_degrees": 0.06572305682003349,
+        "per_image": [
+          {
+            "name": "dslr_images/DSC_0634.JPG",
+            "center_error": 0.0018377550678539579,
+            "rotation_error_degrees": 0.056013726531753134
+          },
+          {
+            "name": "dslr_images/DSC_0635.JPG",
+            "center_error": 0.0014785830098734563,
+            "rotation_error_degrees": 0.05218646268526882
+          },
+          {
+            "name": "dslr_images/DSC_0636.JPG",
+            "center_error": 0.0007136915279504121,
+            "rotation_error_degrees": 0.048852426353279764
+          },
+          {
+            "name": "dslr_images/DSC_0637.JPG",
+            "center_error": 0.00038032167779439795,
+            "rotation_error_degrees": 0.036429505159939236
+          },
+          {
+            "name": "dslr_images/DSC_0638.JPG",
+            "center_error": 0.0019667178902444287,
+            "rotation_error_degrees": 0.06572305682003349
+          },
+          {
+            "name": "dslr_images/DSC_0639.JPG",
+            "center_error": 0.0035824258635993684,
+            "rotation_error_degrees": 0.055205587341160496
+          },
+          {
+            "name": "dslr_images/DSC_0640.JPG",
+            "center_error": 0.0006280298846147844,
+            "rotation_error_degrees": 0.035537043214093636
+          },
+          {
+            "name": "dslr_images/DSC_0641.JPG",
+            "center_error": 0.000600832311275227,
+            "rotation_error_degrees": 0.032904816677008154
+          },
+          {
+            "name": "dslr_images/DSC_0642.JPG",
+            "center_error": 0.0012349085920408181,
+            "rotation_error_degrees": 0.037609967307947294
+          },
+          {
+            "name": "dslr_images/DSC_0643.JPG",
+            "center_error": 0.001222753671944935,
+            "rotation_error_degrees": 0.044579622592020765
+          },
+          {
+            "name": "dslr_images/DSC_0644.JPG",
+            "center_error": 0.001305087453371966,
+            "rotation_error_degrees": 0.05410483357993611
+          },
+          {
+            "name": "dslr_images/DSC_0645.JPG",
+            "center_error": 0.0008666792331633718,
+            "rotation_error_degrees": 0.047820055683752374
+          },
+          {
+            "name": "dslr_images/DSC_0646.JPG",
+            "center_error": 0.002020452705569181,
+            "rotation_error_degrees": 0.0252781541559744
+          },
+          {
+            "name": "dslr_images/DSC_0647.JPG",
+            "center_error": 0.0022926503666337262,
+            "rotation_error_degrees": 0.02958028179898558
+          }
+        ]
+      },
+      "pose_common_baseline": {
+        "matched_cameras": 11,
+        "alignment": "Least-squares Sim(3) fitted to all common camera centers",
+        "translation_units": "Reference coordinate units; metre scale not independently verified",
+        "scale": 0.23872463740244676,
+        "rotation": [
+          [
+            0.9984256676389798,
+            -0.005258371907420977,
+            -0.05584385126887448
+          ],
+          [
+            0.05596199840578792,
+            0.02593369230015831,
+            0.9980960366307999
+          ],
+          [
+            -0.003800122904264823,
+            -0.9996498352566074,
+            0.02618713304942943
+          ]
+        ],
+        "translation": [
+          0.10247938432136841,
+          0.038460897162654904,
+          0.18411851074053096
+        ],
+        "center_rmse": 0.001435047880427077,
+        "center_median": 0.0007430620186845186,
+        "center_max": 0.003562748952610447,
+        "reference_camera_extent": 2.9621689025664306,
+        "center_rmse_percent_extent": 0.04844584922837276,
+        "rotation_mean_degrees": 0.03813159000876871,
+        "rotation_max_degrees": 0.07377349741544585,
+        "per_image": [
+          {
+            "name": "dslr_images/DSC_0634.JPG",
+            "center_error": 0.0006801946646340543,
+            "rotation_error_degrees": 0.04091289339823765
+          },
+          {
+            "name": "dslr_images/DSC_0635.JPG",
+            "center_error": 0.0006273932097430122,
+            "rotation_error_degrees": 0.04219510559933414
+          },
+          {
+            "name": "dslr_images/DSC_0636.JPG",
+            "center_error": 0.0006333748907874738,
+            "rotation_error_degrees": 0.037411341197766984
+          },
+          {
+            "name": "dslr_images/DSC_0638.JPG",
+            "center_error": 0.002207499133950663,
+            "rotation_error_degrees": 0.07377349741544585
+          },
+          {
+            "name": "dslr_images/DSC_0639.JPG",
+            "center_error": 0.003562748952610447,
+            "rotation_error_degrees": 0.035967257577093494
+          },
+          {
+            "name": "dslr_images/DSC_0640.JPG",
+            "center_error": 0.0006572674937752323,
+            "rotation_error_degrees": 0.023837316769159466
+          },
+          {
+            "name": "dslr_images/DSC_0641.JPG",
+            "center_error": 0.0006739577796030059,
+            "rotation_error_degrees": 0.024656329037949405
+          },
+          {
+            "name": "dslr_images/DSC_0642.JPG",
+            "center_error": 0.0007609093989586965,
+            "rotation_error_degrees": 0.021445315462606356
+          },
+          {
+            "name": "dslr_images/DSC_0643.JPG",
+            "center_error": 0.0009181626321367358,
+            "rotation_error_degrees": 0.0308716902036204
+          },
+          {
+            "name": "dslr_images/DSC_0644.JPG",
+            "center_error": 0.0007430620186845186,
+            "rotation_error_degrees": 0.04421869426541932
+          },
+          {
+            "name": "dslr_images/DSC_0645.JPG",
+            "center_error": 0.0009843458577777377,
+            "rotation_error_degrees": 0.04415804916982271
+          }
+        ]
+      },
+      "unregistered": []
+    },
+    {
+      "run": "phase2_improved",
+      "registered_images": 14,
+      "input_images": 14,
+      "sparse_points": 21782,
+      "reprojection_px": 0.4085952670644457,
+      "reprojection_at1600px": 0.20429763353222286,
+      "psnr_db": 18.410069010841386,
+      "ssim": 0.8068216460425796,
+      "per_view": [
+        {
+          "image": "dslr_images/DSC_0634.JPG",
+          "mse": 0.007951462518328392,
+          "psnr_db": 20.995529838940875,
+          "perfect_match": false,
+          "ssim": 0.8864879216743198
+        },
+        {
+          "image": "dslr_images/DSC_0640.JPG",
+          "mse": 0.026953561164178456,
+          "psnr_db": 15.693838467378123,
+          "perfect_match": false,
+          "ssim": 0.7694529087193964
+        },
+        {
+          "image": "dslr_images/DSC_0645.JPG",
+          "mse": 0.01399317054984871,
+          "psnr_db": 18.540838726205166,
+          "perfect_match": false,
+          "ssim": 0.7645241077340225
+        }
+      ],
+      "gaussians": 350000,
+      "iterations": 15000,
+      "sfm_long_side": 3200,
+      "training_long_side": 1280,
+      "eval_sizes": {
+        "dslr_images/DSC_0634.JPG": [
+          640,
+          426
+        ],
+        "dslr_images/DSC_0640.JPG": [
+          640,
+          426
+        ],
+        "dslr_images/DSC_0645.JPG": [
+          640,
+          426
+        ]
+      },
+      "sh_degree": 3,
+      "stage_seconds": {
+        "inspect": 0.36487559999659425,
+        "prepare": 10.03127079999831,
+        "sfm": 1.1596755999999004,
+        "train": 561.2358437999937,
+        "visualize": 0.4666657999987365,
+        "evaluate": 1.7442144000015105
+      },
+      "training_seconds": 561.2358437999937,
+      "wall_seconds": 575.0025459999888,
+      "sfm_compute_seconds": 425.13854739999806,
+      "sfm_reused": true,
+      "sampled_gpu_mib": 1719.0,
+      "pose_all": {
+        "matched_cameras": 14,
+        "alignment": "Least-squares Sim(3) fitted to all common camera centers",
+        "translation_units": "Reference coordinate units; metre scale not independently verified",
+        "scale": 0.2387317471254201,
+        "rotation": [
+          [
+            0.9984224501506191,
+            -0.0062489009675547845,
+            -0.0557993035075899
+          ],
+          [
+            0.055943326672762826,
+            0.025911633951203626,
+            0.9980976562575247
+          ],
+          [
+            -0.004791162282681024,
+            -0.9996447061144663,
+            0.026220341365140266
+          ]
+        ],
+        "translation": [
+          0.10251434951479521,
+          0.038499692965853385,
+          0.18458329281488375
+        ],
+        "center_rmse": 0.0016580477694000959,
+        "center_median": 0.001269998022706392,
+        "center_max": 0.0035824258635993684,
+        "reference_camera_extent": 3.1254041878219065,
+        "center_rmse_percent_extent": 0.05305066704206309,
+        "rotation_mean_degrees": 0.04441610999293951,
+        "rotation_max_degrees": 0.06572305682003349,
+        "per_image": [
+          {
+            "name": "dslr_images/DSC_0634.JPG",
+            "center_error": 0.0018377550678539579,
+            "rotation_error_degrees": 0.056013726531753134
+          },
+          {
+            "name": "dslr_images/DSC_0635.JPG",
+            "center_error": 0.0014785830098734563,
+            "rotation_error_degrees": 0.05218646268526882
+          },
+          {
+            "name": "dslr_images/DSC_0636.JPG",
+            "center_error": 0.0007136915279504121,
+            "rotation_error_degrees": 0.048852426353279764
+          },
+          {
+            "name": "dslr_images/DSC_0637.JPG",
+            "center_error": 0.00038032167779439795,
+            "rotation_error_degrees": 0.036429505159939236
+          },
+          {
+            "name": "dslr_images/DSC_0638.JPG",
+            "center_error": 0.0019667178902444287,
+            "rotation_error_degrees": 0.06572305682003349
+          },
+          {
+            "name": "dslr_images/DSC_0639.JPG",
+            "center_error": 0.0035824258635993684,
+            "rotation_error_degrees": 0.055205587341160496
+          },
+          {
+            "name": "dslr_images/DSC_0640.JPG",
+            "center_error": 0.0006280298846147844,
+            "rotation_error_degrees": 0.035537043214093636
+          },
+          {
+            "name": "dslr_images/DSC_0641.JPG",
+            "center_error": 0.000600832311275227,
+            "rotation_error_degrees": 0.032904816677008154
+          },
+          {
+            "name": "dslr_images/DSC_0642.JPG",
+            "center_error": 0.0012349085920408181,
+            "rotation_error_degrees": 0.037609967307947294
+          },
+          {
+            "name": "dslr_images/DSC_0643.JPG",
+            "center_error": 0.001222753671944935,
+            "rotation_error_degrees": 0.044579622592020765
+          },
+          {
+            "name": "dslr_images/DSC_0644.JPG",
+            "center_error": 0.001305087453371966,
+            "rotation_error_degrees": 0.05410483357993611
+          },
+          {
+            "name": "dslr_images/DSC_0645.JPG",
+            "center_error": 0.0008666792331633718,
+            "rotation_error_degrees": 0.047820055683752374
+          },
+          {
+            "name": "dslr_images/DSC_0646.JPG",
+            "center_error": 0.002020452705569181,
+            "rotation_error_degrees": 0.0252781541559744
+          },
+          {
+            "name": "dslr_images/DSC_0647.JPG",
+            "center_error": 0.0022926503666337262,
+            "rotation_error_degrees": 0.02958028179898558
+          }
+        ]
+      },
+      "pose_common_baseline": {
+        "matched_cameras": 11,
+        "alignment": "Least-squares Sim(3) fitted to all common camera centers",
+        "translation_units": "Reference coordinate units; metre scale not independently verified",
+        "scale": 0.23872463740244676,
+        "rotation": [
+          [
+            0.9984256676389798,
+            -0.005258371907420977,
+            -0.05584385126887448
+          ],
+          [
+            0.05596199840578792,
+            0.02593369230015831,
+            0.9980960366307999
+          ],
+          [
+            -0.003800122904264823,
+            -0.9996498352566074,
+            0.02618713304942943
+          ]
+        ],
+        "translation": [
+          0.10247938432136841,
+          0.038460897162654904,
+          0.18411851074053096
+        ],
+        "center_rmse": 0.001435047880427077,
+        "center_median": 0.0007430620186845186,
+        "center_max": 0.003562748952610447,
+        "reference_camera_extent": 2.9621689025664306,
+        "center_rmse_percent_extent": 0.04844584922837276,
+        "rotation_mean_degrees": 0.03813159000876871,
+        "rotation_max_degrees": 0.07377349741544585,
+        "per_image": [
+          {
+            "name": "dslr_images/DSC_0634.JPG",
+            "center_error": 0.0006801946646340543,
+            "rotation_error_degrees": 0.04091289339823765
+          },
+          {
+            "name": "dslr_images/DSC_0635.JPG",
+            "center_error": 0.0006273932097430122,
+            "rotation_error_degrees": 0.04219510559933414
+          },
+          {
+            "name": "dslr_images/DSC_0636.JPG",
+            "center_error": 0.0006333748907874738,
+            "rotation_error_degrees": 0.037411341197766984
+          },
+          {
+            "name": "dslr_images/DSC_0638.JPG",
+            "center_error": 0.002207499133950663,
+            "rotation_error_degrees": 0.07377349741544585
+          },
+          {
+            "name": "dslr_images/DSC_0639.JPG",
+            "center_error": 0.003562748952610447,
+            "rotation_error_degrees": 0.035967257577093494
+          },
+          {
+            "name": "dslr_images/DSC_0640.JPG",
+            "center_error": 0.0006572674937752323,
+            "rotation_error_degrees": 0.023837316769159466
+          },
+          {
+            "name": "dslr_images/DSC_0641.JPG",
+            "center_error": 0.0006739577796030059,
+            "rotation_error_degrees": 0.024656329037949405
+          },
+          {
+            "name": "dslr_images/DSC_0642.JPG",
+            "center_error": 0.0007609093989586965,
+            "rotation_error_degrees": 0.021445315462606356
+          },
+          {
+            "name": "dslr_images/DSC_0643.JPG",
+            "center_error": 0.0009181626321367358,
+            "rotation_error_degrees": 0.0308716902036204
+          },
+          {
+            "name": "dslr_images/DSC_0644.JPG",
+            "center_error": 0.0007430620186845186,
+            "rotation_error_degrees": 0.04421869426541932
+          },
+          {
+            "name": "dslr_images/DSC_0645.JPG",
+            "center_error": 0.0009843458577777377,
+            "rotation_error_degrees": 0.04415804916982271
+          }
+        ]
+      },
+      "unregistered": []
+    }
+  ],
+  "baseline_preserved": true,
+  "exact_holdout_targets_verified": true,
+  "protocol": "Identical held-out identities, image bytes, resolution and pixel intrinsics. Each reconstruction uses its own estimated extrinsics. SfM uses all photographs; additional registered images become training views.",
+  "pose_protocol": "Independent Sim(3) center alignment to supplied reference poses, also evaluated on the identical 11 baseline cameras. Reference units are not assumed to be metres.",
+  "memory_protocol": "Sampled whole-GPU usage, not exact peak; 6500 MiB stop threshold for new runs.",
+  "limitations": [
+    "Only one 14-image scene; not a controlled ablation or general benchmark",
+    "Sparse points/Gaussian centers are not validated surfaces",
+    "No reference laser accuracy/completeness reported",
+    "Brush checkpoints reset optimizer state on warm-start"
+  ]
+}

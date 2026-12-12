@@ -1,0 +1,72 @@
+[
+  {
+    "path": "__init__.py",
+    "bytes": 46,
+    "sha256": "a2c5b81b8924090c871944eae5c1ab5f12a3e2680fc9f195a10f6b8a8790da2b"
+  },
+  {
+    "path": "archives.py",
+    "bytes": 2704,
+    "sha256": "c7715673fc94b55daecd561ab526d71df10fb7cc072ab51e6393b2d20a1835a6"
+  },
+  {
+    "path": "brush.py",
+    "bytes": 7060,
+    "sha256": "d0110c1dc28df7398adb5dff46b7512dd488cc6370014bc4c017cc0d95065b34"
+  },
+  {
+    "path": "common.py",
+    "bytes": 5171,
+    "sha256": "0efdb7c0363970152cb0963476184fbe9ab9ef79dc30387d5e78d5ca25cde8fa"
+  },
+  {
+    "path": "evaluate.py",
+    "bytes": 4017,
+    "sha256": "e07ea253bc68628273b03a676cda4533225c33da49294692f21892d4ff8fdf36"
+  },
+  {
+    "path": "fixed_evaluation.py",
+    "bytes": 4454,
+    "sha256": "b8db25f1e4dc83f900c2a35f1e7b213afe30ce2da40d1f1b22ef0f10715b9b59"
+  },
+  {
+    "path": "gaussian.py",
+    "bytes": 8505,
+    "sha256": "e2c61cf1631cf76f4a3c84f96bec91242df85f487d237b48ec20a4fee86af178"
+  },
+  {
+    "path": "model.py",
+    "bytes": 6439,
+    "sha256": "89f25bf1e5b0ef5e093993427e62ca32b252abb93e42a57dec50cb3c070999da"
+  },
+  {
+    "path": "pipeline.py",
+    "bytes": 5733,
+    "sha256": "fafff67b61c76315209f1c3a138a67416d7c261c45bcfa9dadb00a66234a5ef9"
+  },
+  {
+    "path": "pose_metrics.py",
+    "bytes": 2135,
+    "sha256": "c498fd68f77b72d2c834302cece6094cdd2e31ea2cf7e22e360be687a36f3950"
+  },
+  {
+    "path": "prepare.py",
+    "bytes": 3377,
+    "sha256": "5d0272965705f33b20679496959280a278b2451f8c3cadd9320dd32746ea12cd"
+  },
+  {
+    "path": "sfm.py",
+    "bytes": 7739,
+    "sha256": "7a7b9cff0c20e5dc04c167b0ba17947267eb2196484ca8fb848360a7d5fd0745"
+  },
+  {
+    "path": "training.py",
+    "bytes": 369,
+    "sha256": "c5d5614a357ed48d0a9359e5d53f329f192b492efc448b368f51efd55eaadbdb"
+  },
+  {
+    "path": "visualize.py",
+    "bytes": 2771,
+    "sha256": "d130eb6655fd3df4fae8ecf72558bebeb8ccd0502c2606c3c43a07341dd44d87"
+  }
+]

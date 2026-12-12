@@ -1,0 +1,47 @@
+{
+  "prepare": {
+    "extract_archives": true,
+    "archives": [{"key": "raw", "path": "pipes_dslr_jpg.7z"}],
+    "images": {"root": "raw", "path": "pipes/images"},
+    "model": {"root": "raw", "path": "pipes/dslr_calibration_jpg"},
+    "max_image_side": 1600
+  },
+  "sfm": {
+    "backend": "colmap",
+    "executable": "tools/colmap-4.2.1/bin/colmap.exe",
+    "load_shared_intrinsics": true,
+    "matcher": "exhaustive_matcher",
+    "feature_options": {
+      "FeatureExtraction.type": "SIFT",
+      "FeatureExtraction.use_gpu": 0,
+      "FeatureExtraction.num_threads": 4,
+      "SiftExtraction.max_num_features": 8192
+    },
+    "match_options": {
+      "FeatureMatching.use_gpu": 0,
+      "FeatureMatching.num_threads": 4,
+      "FeatureMatching.type": "SIFT_BRUTEFORCE"
+    },
+    "mapper_options": {
+      "Mapper.num_threads": 4,
+      "Mapper.ba_use_gpu": 0,
+      "Mapper.ba_refine_focal_length": 0,
+      "Mapper.ba_refine_principal_point": 0,
+      "Mapper.ba_refine_extra_params": 0
+    }
+  },
+  "train": {
+    "backend": "brush",
+    "executable": "tools/brush-0.3.0/brush_app.exe",
+    "iterations": 1500,
+    "checkpoint_every": 500,
+    "max_initial_points": 20000,
+    "max_splats": 50000,
+    "max_resolution": 640,
+    "sh_degree": 0,
+    "holdout_every": 5,
+    "refine_every": 100,
+    "timeout_seconds": 1800,
+    "seed": 42
+  }
+}

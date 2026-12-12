@@ -1,0 +1,151 @@
+[
+  {
+    "asset": "assets/comparison_1.jpg",
+    "sha256": "28cf0ca5d1d4be90e81db9ccd1a0df8053e9bb5fc91677b38627c12fc8bf47ab",
+    "sources": [
+      {
+        "path": "outputs/phase2/comparison_1.png",
+        "sha256": "90ba7b7b06a5bd99006cfdef9c3c57bca862d36ccade2c1b35c37f83614f1624"
+      }
+    ]
+  },
+  {
+    "asset": "assets/comparison_2.jpg",
+    "sha256": "368941084a5872bcfa5a670344a8af91bb250cf991cda7e396c841674ea22edd",
+    "sources": [
+      {
+        "path": "outputs/phase2/comparison_2.png",
+        "sha256": "00cb055f6268aa776a9f21f5409e27885833fe10eca11a70d8a777325316846f"
+      }
+    ]
+  },
+  {
+    "asset": "assets/comparison_3.jpg",
+    "sha256": "74e2abbaf6d57097b7f0973742b362de10a37747a71d5ea5c70304b928a71504",
+    "sources": [
+      {
+        "path": "outputs/phase2/comparison_3.png",
+        "sha256": "0f2229b6dd48014dc4d11290fab60fa0918f8fc87f6c38a2c50804b453e556aa"
+      }
+    ]
+  },
+  {
+    "asset": "assets/baseline_geometry.svg",
+    "sha256": "994503ab2088110b01331395fb79a212aa837b75182cdcd3fb48dad671b5047a",
+    "sources": [
+      {
+        "path": "outputs/ETH3D_Pipes/colmap_brush_calibrated/sfm/scene.json",
+        "sha256": "9c78b8a458fd31eddc138ad29d44b7f86b76bef24621888bf9eb645481e35af6"
+      }
+    ]
+  },
+  {
+    "asset": "assets/progressive_geometry.svg",
+    "sha256": "50ca336a239bf212976f5c0b55ed9c31bac86af4d0bf54acd2bce864b42d24ff",
+    "sources": [
+      {
+        "path": "outputs/ETH3D_Pipes/phase2_progressive/sfm/scene.json",
+        "sha256": "d39825da61c698e4a295e65ba1094cb4bc7a625dc44f63d5c7125eca89896173"
+      }
+    ]
+  },
+  {
+    "asset": "assets/input_overview.jpg",
+    "sha256": "5dc91af9c72a9936207a4ed6c86822dcc1346142bfb597e218d4e07df0886261",
+    "sources": [
+      {
+        "path": "outputs/ETH3D_Pipes/phase2_progressive/prepare/images/dslr_images/DSC_0634.JPG",
+        "sha256": "60f0830f91c580833a67a90e5f54608d4a65c9588bf168a49f1f6000df1b9ca1"
+      },
+      {
+        "path": "outputs/ETH3D_Pipes/phase2_progressive/prepare/images/dslr_images/DSC_0635.JPG",
+        "sha256": "fc6cc2757dffe9847acb98db147cf4e5064ecac0530025d8119b094f900efbd3"
+      },
+      {
+        "path": "outputs/ETH3D_Pipes/phase2_progressive/prepare/images/dslr_images/DSC_0636.JPG",
+        "sha256": "5ae8c07da2e3d802dc17cfce1d4555b5fdbcaf353953f1db30b9f990eb6b82e3"
+      },
+      {
+        "path": "outputs/ETH3D_Pipes/phase2_progressive/prepare/images/dslr_images/DSC_0637.JPG",
+        "sha256": "f0355caadf85e8e6191b1601cc20291a1734ace5f1e2c2bc607b88e66f9eea6f"
+      },
+      {
+        "path": "outputs/ETH3D_Pipes/phase2_progressive/prepare/images/dslr_images/DSC_0638.JPG",
+        "sha256": "fa274a8a9422c64f8064a149a65f7c52146d38db3cdeea39e0962e354e3c7512"
+      },
+      {
+        "path": "outputs/ETH3D_Pipes/phase2_progressive/prepare/images/dslr_images/DSC_0639.JPG",
+        "sha256": "0282665c802448ed83844e7b9036addc1f2d83b3113190a48e89b3d532e64358"
+      },
+      {
+        "path": "outputs/ETH3D_Pipes/phase2_progressive/prepare/images/dslr_images/DSC_0640.JPG",
+        "sha256": "4967fc47aa944fe2987ab1e9923fbb44a44e568dc99357d6b5a3bc01222e8e74"
+      },
+      {
+        "path": "outputs/ETH3D_Pipes/phase2_progressive/prepare/images/dslr_images/DSC_0641.JPG",
+        "sha256": "970a4204d0877e59c8f444e9c7d669af0aaea3e420f5565db3d65b6932faca5f"
+      },
+      {
+        "path": "outputs/ETH3D_Pipes/phase2_progressive/prepare/images/dslr_images/DSC_0642.JPG",
+        "sha256": "bfa20f30847d07e7c80d50f34e3b838feea54f16eda829b92c919e4dec00d3e8"
+      },
+      {
+        "path": "outputs/ETH3D_Pipes/phase2_progressive/prepare/images/dslr_images/DSC_0643.JPG",
+        "sha256": "1cca6a6e932baccb754f4069682cd671edb2584c9130257780a164fbf594d045"
+      },
+      {
+        "path": "outputs/ETH3D_Pipes/phase2_progressive/prepare/images/dslr_images/DSC_0644.JPG",
+        "sha256": "1a64ac176c3a769371ce475a82a0fafedcc61150560a6b1200788166c31cc48d"
+      },
+      {
+        "path": "outputs/ETH3D_Pipes/phase2_progressive/prepare/images/dslr_images/DSC_0645.JPG",
+        "sha256": "e1fbfa6a781a2401518d72b5d4637de1a57de84486649e8454d48f4d8a33cbc4"
+      },
+      {
+        "path": "outputs/ETH3D_Pipes/phase2_progressive/prepare/images/dslr_images/DSC_0646.JPG",
+        "sha256": "b387d6622a957bf7640526238f1f31c81a5a2ddbe1b47439e5697275f66307bd"
+      },
+      {
+        "path": "outputs/ETH3D_Pipes/phase2_progressive/prepare/images/dslr_images/DSC_0647.JPG",
+        "sha256": "e3c80537f2153a196d99ab76c9aa491ae251233c2f0eaecb286d174676e904c7"
+      }
+    ]
+  },
+  {
+    "asset": "assets/architecture.svg",
+    "sha256": "425ee0e16b267aaa48be55444ec0ffd69444c5e525b35cc13e52fb791f99915a",
+    "sources": []
+  },
+  {
+    "asset": "assets/metrics.svg",
+    "sha256": "80ca3b2a4b8a613fed20bf2a7f7000012a91bb2bcbe48bf05bc55ab90881ca63",
+    "sources": [
+      {
+        "path": "outputs/phase2/comparison.json",
+        "sha256": "30eeb70c1eca0e3a859ba512df8c5bbe16bf9056a0f696c702c9efb8a639cfa4"
+      }
+    ]
+  },
+  {
+    "asset": "assets/pipes_demo.mp4",
+    "sha256": "8ccea7a4cfbd2390e5a367aaeee7e9044d7109bb03087ca7772f116be0d18945",
+    "sources": [
+      {
+        "path": "assets/pipes_demo.mp4.mp4",
+        "sha256": "31abce45d04d67ff0020dcd04f3786e17b593ea00872a4302fc8e720c717c02f"
+      }
+    ],
+    "transform": "Silent H.264 transcode, resized with aspect ratio preserved; descriptive metadata cleared"
+  },
+  {
+    "asset": "assets/pipes_demo_thumbnail.jpg",
+    "sha256": "48e602b8061204fdfd29020b91a4e7f1730e8d334d85427beb92b8fd824d9431",
+    "sources": [
+      {
+        "path": "assets/pipes_demo.mp4.mp4",
+        "sha256": "31abce45d04d67ff0020dcd04f3786e17b593ea00872a4302fc8e720c717c02f"
+      }
+    ],
+    "transform": "Actual frame at approximately 2 seconds, decoded to JPEG"
+  }
+]

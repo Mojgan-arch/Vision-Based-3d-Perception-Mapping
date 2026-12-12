@@ -1,0 +1,68 @@
+{
+  "prepare": {
+    "extract_archives": true,
+    "archives": [{"key": "raw", "path": "pipes_dslr_jpg.7z"}],
+    "images": {"root": "raw", "path": "pipes/images"},
+    "model": {"root": "raw", "path": "pipes/dslr_calibration_jpg"},
+    "max_image_side": 3200,
+    "jpeg_quality": 98
+  },
+  "sfm": {
+    "backend": "colmap",
+    "executable": "tools/colmap-4.2.1/bin/colmap.exe",
+    "load_shared_intrinsics": true,
+    "matcher": "exhaustive_matcher",
+    "feature_options": {
+      "FeatureExtraction.type": "SIFT",
+      "FeatureExtraction.use_gpu": 0,
+      "FeatureExtraction.num_threads": 2,
+      "SiftExtraction.max_num_features": 32768,
+      "SiftExtraction.peak_threshold": 0.003
+    },
+    "match_options": {
+      "FeatureMatching.use_gpu": 0,
+      "FeatureMatching.num_threads": 2,
+      "FeatureMatching.type": "SIFT_BRUTEFORCE",
+      "FeatureMatching.guided_matching": 1,
+      "TwoViewGeometry.max_num_trials": 20000,
+      "TwoViewGeometry.max_error": 3
+    },
+    "mapper_options": {
+      "Mapper.num_threads": 2,
+      "Mapper.ba_use_gpu": 0,
+      "Mapper.ba_refine_focal_length": 0,
+      "Mapper.ba_refine_principal_point": 0,
+      "Mapper.ba_refine_extra_params": 0,
+      "Mapper.ba_global_max_num_iterations": 100,
+      "Mapper.max_reg_trials": 6,
+      "Mapper.min_model_size": 3,
+      "Mapper.tri_ignore_two_view_tracks": 0,
+      "Mapper.filter_max_reproj_error": 3
+    },
+    "bundle_adjustment_options": {
+      "BundleAdjustment.refine_focal_length": 0,
+      "BundleAdjustment.refine_principal_point": 0,
+      "BundleAdjustment.refine_extra_params": 0,
+      "BundleAdjustmentCeres.max_num_iterations": 100,
+      "BundleAdjustmentCeres.use_gpu": 0
+    }
+  },
+  "train": {
+    "backend": "brush",
+    "executable": "tools/brush-0.3.0/brush_app.exe",
+    "evaluation_reference": "outputs/ETH3D_Pipes/colmap_brush_calibrated",
+    "iterations": 5000,
+    "checkpoint_every": 1000,
+    "max_initial_points": 50000,
+    "max_splats": 200000,
+    "max_resolution": 960,
+    "sh_degree": 2,
+    "holdout_every": 5,
+    "refine_every": 100,
+    "growth_select_fraction": 0.2,
+    "growth_grad_threshold": 0.00002,
+    "gpu_memory_guard_mib": 6500,
+    "timeout_seconds": 3600,
+    "seed": 42
+  }
+}

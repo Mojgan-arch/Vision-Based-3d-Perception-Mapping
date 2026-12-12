@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-12",
+  "source_path": "assets/pipes_demo.mp4.mp4",
+  "playback_path": "assets/pipes_demo.mp4",
+  "original": {
+    "bytes": 4983854,
+    "sha256": "31abce45d04d67ff0020dcd04f3786e17b593ea00872a4302fc8e720c717c02f",
+    "tracks": [
+      "vide",
+      "soun"
+    ],
+    "top_level_boxes": [
+      "ftyp",
+      "free",
+      "mdat",
+      "moov"
+    ],
+    "sample_entries": [
+      "avc1",
+      "mp4a"
+    ],
+    "duration_seconds": 35.086,
+    "width": 1130,
+    "height": 1080,
+    "fps": 30.0,
+    "codec": "H264"
+  },
+  "playback": {
+    "bytes": 3548767,
+    "sha256": "8ccea7a4cfbd2390e5a367aaeee7e9044d7109bb03087ca7772f116be0d18945",
+    "tracks": [
+      "vide"
+    ],
+    "top_level_boxes": [
+      "ftyp",
+      "uuid",
+      "mdat",
+      "moov"
+    ],
+    "sample_entries": [
+      "avc1"
+    ],
+    "duration_seconds": 35.0999666,
+    "width": 904,
+    "height": 864,
+    "fps": 30.0,
+    "codec": "H264"
+  },
+  "thumbnail": {
+    "path": "assets/pipes_demo_thumbnail.jpg",
+    "bytes": 134730,
+    "dimensions": [
+      1130,
+      1080
+    ],
+    "timestamp_seconds": 2,
+    "sha256": "48e602b8061204fdfd29020b91a4e7f1730e8d334d85427beb92b8fd824d9431",
+    "exif_present": false
+  },
+  "original_preserved": true,
+  "encoder": "Existing Windows Media Foundation / WinRT MediaTranscoder",
+  "processing": {
+    "target_video_bitrate": 800000,
+    "audio_removed": true,
+    "descriptive_metadata_cleared": true,
+    "software_installed": false,
+    "original_metadata": "Editor settings and a unique editor video identifier present; original retained locally. Identifier not reproduced in public evidence.",
+    "playback_metadata": "No editor identifier/settings or descriptive encoding-time metadata retained; MP4 structural timing/codec fields remain."
+  },
+  "privacy": {
+    "sample_seconds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ],
+    "full_resolution_inspection_seconds": [
+      0,
+      2
+    ],
+    "visible_private_information_found": false,
+    "visible_nonprivate_details": [
+      "ETH3D image filenames",
+      "Brush interface",
+      "200000 splats and SH degree 2",
+      "GPU model and driver",
+      "Facility signage in ETH3D scene"
+    ],
+    "limitations": [
+      "One-second samples are not a frame-exhaustive review.",
+      "Original AAC audio was not listened to; original excluded, public copy has no audio.",
+      "Recording rights and intended ETH3D noncommercial/share-alike use require confirmation."
+    ]
+  },
+  "protected_prior_files_hash_verified": [
+    "assets/architecture.svg",
+    "assets/baseline_geometry.svg",
+    "assets/comparison_1.jpg",
+    "assets/comparison_2.jpg",
+    "assets/comparison_3.jpg",
+    "assets/input_overview.jpg",
+    "assets/metrics.svg",
+    "assets/progressive_geometry.svg",
+    "configs/new_dataset.json",
+    "configs/phase2_improved.json",
+    "configs/phase2_progressive.json",
+    "configs/poc_colmap_brush_calibrated.json",
+    "configs/tools.lock.json",
+    "DATASET.md",
+    "docs/ARCHITECTURE.md",
+    "docs/CODE_WALKTHROUGH.md",
+    "docs/DEPENDENCIES.md",
+    "docs/EVALUATION.md",
+    "docs/METHODOLOGY.md",
+    "docs/provenance/colmap_brush_calibrated_executed_source.json",
+    "docs/provenance/copied_files.json",
+    "docs/provenance/evidence.json",
+    "docs/provenance/phase2_improved_executed_source.json",
+    "docs/provenance/phase2_progressive_executed_source.json",
+    "docs/PUBLICATION_ELIGIBILITY.md",
+    "docs/results/comparison.json",
+    "docs/results/dependency_metadata.json",
+    "docs/results/historical_checks.json",
+    "docs/results/verification.json",
+    "launch_viewer.cmd",
+    "requirements.lock.txt",
+    "requirements.txt",
+    "run_pipeline.cmd",
+    "run_pipeline.py",
+    "scripts/compare_runs.py",
+    "scripts/snapshot_baseline.py",
+    "src/__init__.py",
+    "src/archives.py",
+    "src/brush.py",
+    "src/common.py",
+    "src/evaluate.py",
+    "src/fixed_evaluation.py",
+    "src/gaussian.py",
+    "src/model.py",
+    "src/pipeline.py",
+    "src/pose_metrics.py",
+    "src/prepare.py",
+    "src/sfm.py",
+    "src/training.py",
+    "src/visualize.py",
+    "tests/test_brush.py",
+    "tests/test_phase2.py",
+    "tests/test_pipeline.py",
+    "tests/verify_reconstruction.py",
+    "THIRD_PARTY_NOTICES.md"
+  ],
+  "checks": {
+    "original_hash_unchanged": true,
+    "below_9500000_bytes": true,
+    "h264_mp4": true,
+    "public_audio_tracks": 0,
+    "thumbnail_actual_video_frame": true,
+    "no_exif_in_thumbnail": true,
+    "36_samples_decoded_each_copy": true,
+    "no_other_project_access": true,
+    "no_sfm_or_training": true,
+    "no_git_or_upload": true,
+    "github_inline_playback": "Pending actual authorized upload and Preview check; no URL invented."
+  }
+}

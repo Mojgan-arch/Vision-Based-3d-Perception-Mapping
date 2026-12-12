@@ -1,0 +1,20 @@
+.venv/
+.cache/
+__pycache__/
+*.py[cod]
+target/
+Backup/
+tools/
+Datasets/
+outputs/
+logs/
+*.ply
+*.pt
+*.pth
+*.7z
+*.zip
+.publication/
+.env
+.env.*
+# Preserve the supplied recording locally; publish the reviewed silent derivative.
+/assets/pipes_demo.mp4.mp4

@@ -1,0 +1,23 @@
+{
+  "python_version": "3.12.10",
+  "tools": [
+    {
+      "name": "colmap",
+      "version": "4.2.1",
+      "directory": "colmap-4.2.1",
+      "filename": "colmap-x64-windows-nocuda.zip",
+      "url": "https://github.com/colmap/colmap/releases/download/4.2.1/colmap-x64-windows-nocuda.zip",
+      "bytes": 127731595,
+      "sha256": "c493d88cb4a43f21afba42cb55bf786e5434a0420e73db0ba1454c5d8b3686ae"
+    },
+    {
+      "name": "brush",
+      "version": "0.3.0",
+      "directory": "brush-0.3.0",
+      "filename": "brush-app-x86_64-pc-windows-msvc.zip",
+      "url": "https://github.com/ArthurBrussee/brush/releases/download/v0.3.0/brush-app-x86_64-pc-windows-msvc.zip",
+      "bytes": 158791348,
+      "sha256": "b68e3e9cf052d51bf3ee30776fa5a364de7f2ba13b58443128ff797bb7bcfcd6"
+    }
+  ]
+}

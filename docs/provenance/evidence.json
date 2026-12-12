@@ -1,0 +1,82 @@
+[
+  {
+    "source_relative_path": "outputs/phase2/comparison.json",
+    "sha256": "30eeb70c1eca0e3a859ba512df8c5bbe16bf9056a0f696c702c9efb8a639cfa4"
+  },
+  {
+    "source_relative_path": "PHASE2.txt",
+    "sha256": "b2efd7530bee6c8062ad9706efe434b5c0fe7f91db85e14c96ec843610b6a3ea"
+  },
+  {
+    "source_relative_path": "STATUS.md",
+    "sha256": "1e48dd7bb1e63c29e7ef5d27edd4b953fd70592e26689f7e33d9d0e7e17cb8a5"
+  },
+  {
+    "source_relative_path": "logs/provision/environment.json",
+    "sha256": "609f7dfcf110f779481b835f36513779607e70e2e06e248509d7ae945e25e55a"
+  },
+  {
+    "source_relative_path": "requirements.lock.txt",
+    "sha256": "2db7ee8a849af8442b0f6e4fe2a7f55da969a637437b0c36e2b9602d8eb2d639"
+  },
+  {
+    "source_relative_path": "outputs/ETH3D_Pipes/colmap_brush_calibrated/evaluate/metrics.json",
+    "sha256": "ed73f44eba9faf8346b0e0ec3e0ada3fc4884fef2b72ce15926b6ca08177aca2"
+  },
+  {
+    "source_relative_path": "outputs/ETH3D_Pipes/colmap_brush_calibrated/train/training.json",
+    "sha256": "d386c6a9555a7171bddac6e73c458f2ad25f6db0121e9c87a89bcfda2f65949c"
+  },
+  {
+    "source_relative_path": "outputs/ETH3D_Pipes/colmap_brush_calibrated/config.json",
+    "sha256": "f0e4482d5eff334f2fe68de4f7261aee013998f9bbe988a2ca0f33b3261b534e"
+  },
+  {
+    "source_relative_path": "outputs/ETH3D_Pipes/colmap_brush_calibrated/source.json",
+    "sha256": "2ed727bf4d8b2f610b913eb60b9fa1e4f810d8b59cc34360d00f0d22826d9322"
+  },
+  {
+    "source_relative_path": "outputs/ETH3D_Pipes/colmap_brush_calibrated/state.json",
+    "sha256": "381d39c8470982651b4330dee44dec0a91b76c1115942d7f68b1e423ad002e57"
+  },
+  {
+    "source_relative_path": "outputs/ETH3D_Pipes/phase2_progressive/evaluate/metrics.json",
+    "sha256": "b1544e23795c15faee281560741cd497b6217a04cead9c18669bd50a9c64ee34"
+  },
+  {
+    "source_relative_path": "outputs/ETH3D_Pipes/phase2_progressive/train/training.json",
+    "sha256": "553bbbe012c99621f03e0ea7be7bd4ea3152e171d1a47f5be40b98730a756ea1"
+  },
+  {
+    "source_relative_path": "outputs/ETH3D_Pipes/phase2_progressive/config.json",
+    "sha256": "7634a316b286bdee2c8c81dda504f64ee7053d5a37a4a9fdfbda7d4f22955b4f"
+  },
+  {
+    "source_relative_path": "outputs/ETH3D_Pipes/phase2_progressive/source.json",
+    "sha256": "2f9dfb486cce6a97a64a2289d1fee033f050995b314938228f341157ed78ce56"
+  },
+  {
+    "source_relative_path": "outputs/ETH3D_Pipes/phase2_progressive/state.json",
+    "sha256": "46a4cedd4c57207efa9a6ef56888c8ff264ad92f4f05d259f69cb0d215e0ccfc"
+  },
+  {
+    "source_relative_path": "outputs/ETH3D_Pipes/phase2_improved/evaluate/metrics.json",
+    "sha256": "8657794eae3ffed65e5391c4c69041804bea8eed9413da318bb66290f2a47fb0"
+  },
+  {
+    "source_relative_path": "outputs/ETH3D_Pipes/phase2_improved/train/training.json",
+    "sha256": "650786e340247964e6f6394be2d9a84473e35cab24db6b23fde6965290e5632c"
+  },
+  {
+    "source_relative_path": "outputs/ETH3D_Pipes/phase2_improved/config.json",
+    "sha256": "8a579bd029c3af3028ab5fbfd0d8278782ed47e0adb862be1bfb15089119633c"
+  },
+  {
+    "source_relative_path": "outputs/ETH3D_Pipes/phase2_improved/source.json",
+    "sha256": "2f9dfb486cce6a97a64a2289d1fee033f050995b314938228f341157ed78ce56"
+  },
+  {
+    "source_relative_path": "outputs/ETH3D_Pipes/phase2_improved/state.json",
+    "sha256": "0dac723c6c9096237b740e0c66317b8d8401c384890ac650eecf42ee74ec35e0"
+  }
+]

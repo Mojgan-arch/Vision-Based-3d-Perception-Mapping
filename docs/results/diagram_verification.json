@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-12",
+  "scope": "README diagram/readability update and complete removal of the Robotics relevance section; destination workspace only.",
+  "changed_content": [
+    "README.md",
+    "assets/architecture.svg"
+  ],
+  "palette": {
+    "background": "#E5E7EB",
+    "sfm": "#D7E3ED",
+    "gaussian": "#CCE2E0",
+    "text": "#1F2937",
+    "border": "#94A3B8",
+    "arrows": "#64748B"
+  },
+  "checks": {
+    "mermaid_version": "11.12.2",
+    "renderer": "Existing Microsoft Edge, headless local rendering; no GitHub upload",
+    "width_800": {
+      "svg": {
+        "viewBoxWidth": 800,
+        "displayWidth": 800,
+        "effectiveLabelPx": 23,
+        "nodeCount": 11,
+        "labelsOutsideBoxes": []
+      },
+      "mermaid": {
+        "viewBoxWidth": 855.515625,
+        "displayWidth": 800,
+        "effectiveLabelPx": 20.57238872755831,
+        "nodeCount": 11,
+        "labelsOutsideBoxes": []
+      }
+    },
+    "width_720": {
+      "svg": {
+        "displayWidth": 720,
+        "effectiveLabelPx": 20.7,
+        "labelsOutsideBoxes": []
+      },
+      "mermaid": {
+        "displayWidth": 720,
+        "effectiveLabelPx": 18.515149854802477,
+        "labelsOutsideBoxes": []
+      }
+    },
+    "visual_review": "Both diagrams reviewed at 800 and 720 CSS px, without zoom. All 11 workflow nodes retained; no text overlap or clipping observed. Titles centered. SVG labels 23px/600; Mermaid labels 22px/600 before responsive scaling.",
+    "readme_only_requested_edits": true,
+    "robotics_section_removed": true,
+    "protected_public_files_hash_verified": 65,
+    "protected_public_files": [
+      ".gitignore",
+      "assets/ATTRIBUTION.md",
+      "assets/baseline_geometry.svg",
+      "assets/comparison_1.jpg",
+      "assets/comparison_2.jpg",
+      "assets/comparison_3.jpg",
+      "assets/input_overview.jpg",
+      "assets/metrics.svg",
+      "assets/pipes_demo.mp4",
+      "assets/pipes_demo_thumbnail.jpg",
+      "assets/progressive_geometry.svg",
+      "assets/README.md",
+      "configs/new_dataset.json",
+      "configs/phase2_improved.json",
+      "configs/phase2_progressive.json",
+      "configs/poc_colmap_brush_calibrated.json",
+      "configs/tools.lock.json",
+      "DATASET.md",
+      "docs/ARCHITECTURE.md",
+      "docs/CODE_WALKTHROUGH.md",
+      "docs/DEMO.md",
+      "docs/DEPENDENCIES.md",
+      "docs/EVALUATION.md",
+      "docs/METHODOLOGY.md",
+      "docs/provenance/assets.json",
+      "docs/provenance/colmap_brush_calibrated_executed_source.json",
+      "docs/provenance/copied_files.json",
+      "docs/provenance/evidence.json",
+      "docs/provenance/phase2_improved_executed_source.json",
+      "docs/provenance/phase2_progressive_executed_source.json",
+      "docs/PUBLICATION_ELIGIBILITY.md",
+      "docs/results/comparison.json",
+      "docs/results/dependency_metadata.json",
+      "docs/results/historical_checks.json",
+      "docs/results/publication_audit.json",
+      "docs/results/verification.json",
+      "docs/results/video_verification.json",
+      "docs/VERIFICATION.md",
+      "launch_viewer.cmd",
+      "requirements.lock.txt",
+      "requirements.txt",
+      "run_pipeline.cmd",
+      "run_pipeline.py",
+      "scripts/check_repository.py",
+      "scripts/compare_runs.py",
+      "scripts/snapshot_baseline.py",
+      "src/__init__.py",
+      "src/archives.py",
+      "src/brush.py",
+      "src/common.py",
+      "src/evaluate.py",
+      "src/fixed_evaluation.py",
+      "src/gaussian.py",
+      "src/model.py",
+      "src/pipeline.py",
+      "src/pose_metrics.py",
+      "src/prepare.py",
+      "src/sfm.py",
+      "src/training.py",
+      "src/visualize.py",
+      "tests/test_brush.py",
+      "tests/test_phase2.py",
+      "tests/test_pipeline.py",
+      "tests/verify_reconstruction.py",
+      "THIRD_PARTY_NOTICES.md"
+    ],
+    "original_video_hash_unchanged": true,
+    "no_other_project_access": true,
+    "no_reconstruction_or_training": true,
+    "no_git_operations_or_upload": true
+  },
+  "technical_relationships": [
+    "Supplied calibration / scaled known intrinsics, not newly estimated calibration",
+    "COLMAP: SIFT extraction, matching and Structure from Motion",
+    "Estimated camera poses and triangulated sparse points are coupled SfM outputs",
+    "Sparse points feed Gaussian initialization; estimated camera poses and initialized Gaussians feed Brush",
+    "Brush Gaussian Splatting feeds 3D visualization and evaluation"
+  ],
+  "limitations": [
+    "Local Mermaid rendering was verified; GitHub uses its own renderer/version and may vary in supported style configuration.",
+    "No live GitHub preview was attempted because publishing was not authorized."
+  ],
+  "local_preview_files": [
+    ".publication/architecture-800.png",
+    ".publication/architecture-720.png",
+    ".publication/mermaid-800.png",
+    ".publication/mermaid-720.png"
+  ]
+}

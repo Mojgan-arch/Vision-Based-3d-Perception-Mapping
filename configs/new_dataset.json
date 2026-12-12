@@ -1,0 +1,31 @@
+{
+  "prepare": {
+    "extract_archives": false,
+    "archives": [],
+    "images": {"root": "dataset", "path": "images"},
+    "model": null,
+    "max_image_side": 1000
+  },
+  "sfm": {
+    "backend": "colmap",
+    "executable": "tools/colmap-4.2.1/bin/colmap.exe",
+    "matcher": "exhaustive_matcher",
+    "feature_options": {"FeatureExtraction.type": "SIFT", "FeatureExtraction.use_gpu": 0, "FeatureExtraction.num_threads": 4},
+    "match_options": {"FeatureMatching.type": "SIFT_BRUTEFORCE", "FeatureMatching.use_gpu": 0, "FeatureMatching.num_threads": 4},
+    "mapper_options": {"Mapper.num_threads": 4, "Mapper.ba_use_gpu": 0}
+  },
+  "train": {
+    "backend": "brush",
+    "executable": "tools/brush-0.3.0/brush_app.exe",
+    "iterations": 500,
+    "checkpoint_every": 250,
+    "max_initial_points": 20000,
+    "max_splats": 50000,
+    "max_resolution": 640,
+    "sh_degree": 0,
+    "holdout_every": 5,
+    "refine_every": 100,
+    "timeout_seconds": 1800,
+    "seed": 42
+  }
+}
