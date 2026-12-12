@@ -7,8 +7,11 @@ A reproducible Python integration of **COLMAP Structure from Motion** and **Brus
 Watch the original ETH3D Pipes input images followed by interactive exploration of the reconstructed 3D Gaussian Splatting model in Brush. The recording includes close-up views and visible reconstruction artifacts; it demonstrates offline reconstruction viewing, not robot localization or real-time SLAM.
 
 
+<div align="center">
 
 https://github.com/user-attachments/assets/c836ff73-d162-461b-873d-36103cd3114f
+
+</div>
 
 
 [Watch or download the demonstration](https://raw.githubusercontent.com/Mojgan-arch/vision-based-3d-perception-mapping/main/assets/pipes_demo.mp4) · 35 seconds · H.264 MP4 · 3.55 MB · silent
